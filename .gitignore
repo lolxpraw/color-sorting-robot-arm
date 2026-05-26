@@ -1,0 +1,27 @@
+# Build folders
+Debug/
+Release/
+build/
+
+# Object and binary files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# STM32CubeIDE / Eclipse generated files
+.metadata/
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
